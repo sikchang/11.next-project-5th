@@ -7,6 +7,29 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Triangle",
   description: "다양한 작가 다양한 사진",
+
+  openGraph: {
+    title: "Triangle",
+    description: "다양한 작가 다양한 사진",
+    url: "https://sikchang.com",
+    type: "website",
+    siteName: "Triangle",
+    images: [
+      {
+        url: "https://img.com/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Triangle 사이트 이미지",
+      },
+    ],
+    locale: "ko_KR",
+  },
+  twitter: {
+    title: "Triangle",
+    description: "다양한 작가 다양한 사진",
+    images: ["https://img.com/og-image.png"],
+    creator: "@creator_handle",
+  }
 };
 
 export default function RootLayout({

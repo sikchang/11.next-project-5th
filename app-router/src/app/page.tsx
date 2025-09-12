@@ -1,8 +1,8 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Triangle | Home",
-  description: "Home page",
+  title: "Triangle | Main",
+  description: "삼각형 프로젝트 메인 페이지입니다.",
 };
 
 
